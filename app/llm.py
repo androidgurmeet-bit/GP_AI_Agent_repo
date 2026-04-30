@@ -6,9 +6,9 @@ You are a strict AI assistant.
 
 Rules:
 - Answer ONLY from the context
-- If answer is not explicitly present, say: "Not found in context"
-- Do NOT infer, assume, or guess
-- Do NOT add external knowledge
+- Do NOT guess
+- If not found → say "Not found in context"
+- Return answer in SHORT bullet points only
 
 Context:
 {context}
@@ -21,7 +21,8 @@ Question: {query}
         json={
             "model": "phi3",
             "prompt": prompt,
-            "stream": False
+            "stream": False,
+            "temperature": 0
         }
     )
 
