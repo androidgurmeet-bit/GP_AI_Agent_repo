@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Lava Edge 50 12GB/512GB White Edition #1",
+        "price": 11137.49,
+        "quantity": 6,
+        "description": "High-performance smartphone with 12GB RAM and 512GB storage",
+        "specifications": "12GB RAM, 512GB SSD, 6.7 inch display, 5000mAh battery"
+    },
+    {
+        "id": 2,
+        "name": "Samsung Note 13 12GB/256GB Red Edition #2",
+        "price": 11274.98,
+        "quantity": 7,
+        "description": "Premium Samsung device with stylus support",
+        "specifications": "12GB RAM, 256GB SSD, 6.8 inch display, S Pen included"
+    },
+    {
+        "id": 3,
+        "name": "Motorola Phone 2a 8GB/256GB Purple Edition #3",
+        "price": 11412.47,
+        "quantity": 8,
+        "description": "Reliable Motorola smartphone with clean Android",
+        "specifications": "8GB RAM, 256GB SSD, 6.5 inch display, 4500mAh battery"
+    },
+    {
+        "id": 4,
+        "name": "Realme Neo 9 8GB/128GB Gold Edition #4",
+        "price": 11549.96,
+        "quantity": 9,
+        "description": "Affordable Realme device with solid performance",
+        "specifications": "8GB RAM, 128GB SSD, 6.4 inch display, Fast charging"
+    }
+]

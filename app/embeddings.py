@@ -1,12 +1,27 @@
 import re
+import json
 from pypdf import PdfReader
 from sentence_transformers import SentenceTransformer
 print("embeddings.py loaded")
+
 def load_pdf(path):
     reader = PdfReader(path)
     text = ""
     for page in reader.pages:
         text += page.extract_text() or ""
+    return text
+
+def load_json(path):
+    with open(path, 'r') as f:
+        data = json.load(f)
+    
+    # Convert JSON to text format
+    text = ""
+    if isinstance(data, list):
+        for item in data:
+            text += json.dumps(item) + "\n"
+    else:
+        text += json.dumps(data)
     return text
 
 def clean_text(text):
